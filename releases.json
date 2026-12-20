@@ -1,11 +1,12 @@
 {
   "win32-x64-user": {
     "oss": {
-      "version": "e777628d8c15cc88f3242e8dc65744f080bc3e83",
-      "productVersion": "0.2.0-dev.e777628d8c15",
-      "timestamp": 1797697728833,
-      "sourceTimestamp": 1797615299000,
+      "version": "86f5fa5531577d6ea8672a6922d28ccb51ff6f66",
+      "productVersion": "0.2.0-dev.86f5fa553157",
+      "timestamp": 1797784215364,
+      "sourceTimestamp": 1797757686000,
       "supersedes": [
+        "e777628d8c15cc88f3242e8dc65744f080bc3e83",
         "c30d8c769813f342602f5cf09ac1fdc7697274ca",
         "76a12e36d73e50371eb31383ab1b02848f7a96bd",
         "0a9849bbca3b3e83deb72abffe51186e4d36c448",
@@ -1005,7 +1006,6 @@
         "a48be05d0a135281ce37128ba893fd27e9557c8b",
         "052cc9f50d20a547e84d5ed747c748ce2c36c90d",
         "b33971e088d048e7ac74daa049d37b13db12e919",
-        "b3ead5c0abe6230b38d17fcd7b29683c6350c9e2",
         "62dddfb6a3b79d53305f318947af093626f3aa4b",
         "ebbb855ddd7781a9bfcb7cbab77b9ebcba463086",
         "8d694026e4bddc5edc809212f1c852540c156a83",
@@ -3717,7 +3717,6 @@
         "8997e5d76eb121dae9825135dd22ce1474c55548",
         "53395734e7003cd687c07e03e293fcc16bf53db6",
         "3e6c3a232ddf7b80aff0c272a4bf0ae8f3c80f60",
-        "723f68d1d68255a165c6a6e39e48c2268f4a4a07",
         "acbd418916ff55ad2f4fad9246fd9ddf11251464",
         "b428b760d7de0c06388ff03874f04c400894ea13",
         "098c540e7883b19129949e2f7e93349f7c6dda23",
@@ -4035,11 +4034,12 @@
         "f293815c4ceca1e7bbd63d0278a5a99622fb2bcb",
         "3f4efafae8449e60afa8d022ce6d7457bd015e08"
       ],
-      "supersedesFloorTimestamp": 1797202982000,
-      "url": "https://github.com/FedixAI/fedipilot-releases/releases/download/dev-20261218-1734-e777628/FediPilotSetup-x64-0.2.0-dev.e777628d8c15.exe",
-      "sha256hash": "894dc2c75adaf062cf538510ebf1a85347cfb1ac570f7d718d24b4cea7cea818",
-      "releasePage": "https://github.com/FedixAI/fedipilot-releases/releases/tag/dev-20261218-1734-e777628",
+      "supersedesFloorTimestamp": 1797203184000,
+      "url": "https://github.com/FedixAI/fedipilot-releases/releases/download/dev-20261220-0908-86f5fa5/FediPilotSetup-x64-0.2.0-dev.86f5fa553157.exe",
+      "sha256hash": "b5f7889ff9dc4166c4e56e02b04d9e5f0dbbda3d9c525e44a9553672a51fe1b3",
+      "releasePage": "https://github.com/FedixAI/fedipilot-releases/releases/tag/dev-20261220-0908-86f5fa5",
       "published": [
+        "e777628d8c15cc88f3242e8dc65744f080bc3e83",
         "c30d8c769813f342602f5cf09ac1fdc7697274ca",
         "c872ef094dfea3d048fd627c55175b506d7d79ba",
         "baefbfb672c93998c59c797e1c4e0ab4bb740f14",
