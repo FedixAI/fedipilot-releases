@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "at": 1798300934898,
-  "state": "publishing",
+  "at": 1798301178588,
+  "state": "published",
   "commit": "a1bc484e4d0c5b624778de6492e044772eb2342f",
   "mainCommit": "a1bc484e4d0c5b624778de6492e044772eb2342f",
-  "feedCommit": "36deb1c679a26c67ee763cf909434d1e7d81d59b",
+  "feedCommit": "a1bc484e4d0c5b624778de6492e044772eb2342f",
   "watcherCommit": "373cd1fa4ecae6b1e1b0b5b17f426adddd52d883"
 }
