@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "at": 1798785300941,
-  "state": "current",
+  "at": 1798787113124,
+  "state": "failed",
   "commit": "324fb1641fb446dd16c6f47338aecebf044d7382",
   "mainCommit": "324fb1641fb446dd16c6f47338aecebf044d7382",
   "feedCommit": "324fb1641fb446dd16c6f47338aecebf044d7382",
-  "watcherCommit": "95dfa05eb558ba1b1a1d9c0bb37baf6e29cc7d5e"
+  "watcherCommit": "2263192919395d73071f437c0a95aaa0287d5f45"
 }
